@@ -1,0 +1,6 @@
+[submodule "teamtrack-frontend"]
+	path = teamtrack-frontend
+	url = https://github.com/Omargazzah02/teamtrack-front.git
+[submodule "teamtrack-backend"]
+	path = teamtrack-backend
+	url = https://github.com/Omargazzah02/teamtrack-back.git
